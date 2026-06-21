@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/06/20 23:58:35.000.942,=C:\Users\rodri\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/06/20 23:59:23.000.167,C:\Users\rodri\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas=C:\Users\rodri\OneDrive\Documentos\Embarcadero\Studio\Projects\AVALIAÇÃO 2\TelaPrincipal.pas</Transaction>
+    <Transaction>2026/06/20 23:59:23.000.167,C:\Users\rodri\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.dfm=C:\Users\rodri\OneDrive\Documentos\Embarcadero\Studio\Projects\AVALIAÇÃO 2\TelaPrincipal.dfm</Transaction>
+    <Transaction>2026/06/21 00:00:10.000.769,C:\Users\rodri\OneDrive\Documentos\Embarcadero\Studio\Projects\Project1.dproj=C:\Users\rodri\OneDrive\Documentos\Embarcadero\Studio\Projects\AVALIAÇÃO 2\CadastroProdutos.dproj</Transaction>
+    <Transaction>2026/06/21 00:07:09.000.561,=C:\Users\rodri\OneDrive\Documentos\Embarcadero\Studio\Projects\AVALIAÇÃO 2\Unit1.pas</Transaction>
+    <Transaction>2026/06/21 00:07:37.000.000,C:\Users\rodri\OneDrive\Documentos\Embarcadero\Studio\Projects\AVALIAÇÃO 2\Unit1.pas=C:\Users\rodri\OneDrive\Documentos\Embarcadero\Studio\Projects\AVALIAÇÃO 2\TelaCadastro.pas</Transaction>
+    <Transaction>2026/06/21 00:07:37.000.000,C:\Users\rodri\OneDrive\Documentos\Embarcadero\Studio\Projects\AVALIAÇÃO 2\Unit1.dfm=C:\Users\rodri\OneDrive\Documentos\Embarcadero\Studio\Projects\AVALIAÇÃO 2\TelaCadastro.dfm</Transaction>
+  </Transactions>
+</BorlandProject>
